@@ -1,14 +1,18 @@
+# Jan Zaremba · Port of Fino
+
+**Lokální AI · Automatizace · Webové aplikace**
+
+Vyvíjím nástroje pro přepis řeči, ochranu údajů v dokumentech a týmovou práci. Když nahrávky nebo texty nemají opustit počítač, navrhuji zpracování přímo na zařízení.
+
+[Profil na jednu stranu](Port-of-Fino-Jan-Zaremba.pdf) · [Katalog 56 prací](Katalog.pdf)
+
 ![Panorama přístavu Portofino v Itálii](https://upload.wikimedia.org/wikipedia/commons/6/6d/Portofino_Panorama.jpg)
 
 *[Portofino Panorama](https://commons.wikimedia.org/wiki/File:Portofino_Panorama.jpg) · Blackfalcon, 2006 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · beze změn*
 
-# Jan Zaremba · Port of Fino
+**Jak portfolio vzniklo**
 
-Vyvíjím nástroje pro práci s řečí, dokumenty a týmovými službami. Zaměřuji se na situace, kdy data mají zůstat na zařízení uživatele. U každého řešení mě zajímá, jak poznat chybu dřív, než se podle výsledku někdo rozhodne.
-
-> Text a rozvržení tohoto portfolia vygenerovala AI na základě mých projektů a dokumentace.
-
-[Profil na jednu stranu](Port-of-Fino-Jan-Zaremba.pdf) · [Katalog 56 prací](Katalog.pdf) · [Profil na GitHubu](https://github.com/JanZaremba)
+Text a rozvržení portfolia vygenerovala AI z podkladů k mým projektům. Při vývoji a dokumentaci používám AI také jako pomocníka.
 
 <details><summary>English summary</summary>
 
@@ -66,7 +70,7 @@ Zpracovávám živé titulky televizních a parlamentních přenosů. Výskyty v
 
 > Výskyt slova „rozpočet“ označí místo k přečtení. Teprve okolní věty ukážou, zda řečník skutečně mluvil o sledovaném tématu.
 
-Při vývoji a dokumentaci využívám také AI asistenty. Ukázky jsou ilustrační a neobsahují pracovní data. Zdrojové kódy projektů zůstávají soukromé.
+Ukázky jsou ilustrační a neobsahují pracovní data. Zdrojové kódy projektů zůstávají soukromé.
 
 ## Katalog 56 prací
 
