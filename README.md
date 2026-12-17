@@ -1,14 +1,16 @@
-![Port of Fino · Jan Zaremba · Lokální AI, automatizace a webové aplikace](pristav.png)
+![Člun v přístavu před barevnými domy · ilustrace vytvořená AI](portofino.jpg)
 
 # Jan Zaremba · Port of Fino
 
 Vyvíjím nástroje pro práci s řečí, dokumenty a týmovými službami. Zaměřuji se na situace, kdy data mají zůstat na zařízení uživatele. U každého řešení mě zajímá, jak poznat chybu dřív, než se podle výsledku někdo rozhodne.
 
+> Text a rozvržení tohoto portfolia vygenerovala AI na základě mých projektů a dokumentace. Úvodní obrázek je AI ilustrace inspirovaná Portofinem.
+
 [Profil na jednu stranu](Port-of-Fino-Jan-Zaremba.pdf) · [Katalog 56 prací](Katalog.pdf) · [Profil na GitHubu](https://github.com/JanZaremba)
 
 <details><summary>English summary</summary>
 
-I build local AI and web tools for speech, documents and team workflows. My work includes offline transcription, Czech–Vietnamese speech processing, anonymisation and meeting-room bookings. I use AI assistants in development and documentation.
+I build local AI and web tools for speech, documents and team workflows. My work includes offline transcription, Czech–Vietnamese speech processing, anonymisation and meeting-room bookings. I use AI assistants in development and documentation. AI generated this portfolio’s text and layout from my projects and notes, as well as the illustration inspired by Portofino.
 
 </details>
 
