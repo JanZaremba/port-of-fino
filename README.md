@@ -1,16 +1,18 @@
-![Člun v přístavu před barevnými domy · ilustrace vytvořená AI](portofino.jpg)
+![Panorama přístavu Portofino v Itálii](https://upload.wikimedia.org/wikipedia/commons/6/6d/Portofino_Panorama.jpg)
+
+*[Portofino Panorama](https://commons.wikimedia.org/wiki/File:Portofino_Panorama.jpg) · Blackfalcon, 2006 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · beze změn*
 
 # Jan Zaremba · Port of Fino
 
 Vyvíjím nástroje pro práci s řečí, dokumenty a týmovými službami. Zaměřuji se na situace, kdy data mají zůstat na zařízení uživatele. U každého řešení mě zajímá, jak poznat chybu dřív, než se podle výsledku někdo rozhodne.
 
-> Text a rozvržení tohoto portfolia vygenerovala AI na základě mých projektů a dokumentace. Úvodní obrázek je AI ilustrace inspirovaná Portofinem.
+> Text a rozvržení tohoto portfolia vygenerovala AI na základě mých projektů a dokumentace.
 
 [Profil na jednu stranu](Port-of-Fino-Jan-Zaremba.pdf) · [Katalog 56 prací](Katalog.pdf) · [Profil na GitHubu](https://github.com/JanZaremba)
 
 <details><summary>English summary</summary>
 
-I build local AI and web tools for speech, documents and team workflows. My work includes offline transcription, Czech–Vietnamese speech processing, anonymisation and meeting-room bookings. I use AI assistants in development and documentation. AI generated this portfolio’s text and layout from my projects and notes, as well as the illustration inspired by Portofino.
+I build local AI and web tools for speech, documents and team workflows. My work includes offline transcription, Czech–Vietnamese speech processing, anonymisation and meeting-room bookings. I use AI assistants in development and documentation. AI generated this portfolio’s text and layout from my projects and notes.
 
 </details>
 
